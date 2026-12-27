@@ -3,7 +3,7 @@
 A browser-based 2D kite-dueling game built for **Round 2 – Festival-Based Game Development Challenge** (Unstop Igniters Club, SRM University-AP), celebrating **Makar Sankranti** in Andhra Pradesh.
 
 ## Live Demo
-- **Deployed Game Link:** `https://YOUR_USERNAME.github.io/windweaver-amaravati/` *(replace with your live URL after enabling GitHub Pages or Vercel)*
+- **Deployed Game Link:** `https://sudheersms.github.io/windweaver-amaravati/` *(replace with your live URL after enabling GitHub Pages or Vercel)*
 
 ## Project Overview & Objectives
 **Windweaver: Roofs of Amaravati** captures the energy, warmth, and skill of Makar Sankranti rooftop kite flying. Instead of a standard endless runner, players manage **shifting wind gusts**, **live string tension**, and a **Manja Dash** mechanic to cleanly slice rival *patangs* across transitioning skies.
